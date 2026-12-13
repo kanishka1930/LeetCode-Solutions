@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/kanishka1930/LeetCode-Solutions/tree/main/0043-multiply-strings/) | Medium |
 | [0048-rotate-image](https://github.com/kanishka1930/LeetCode-Solutions/tree/main/0048-rotate-image/) | Medium |
 | [0050-powx-n](https://github.com/kanishka1930/LeetCode-Solutions/tree/main/0050-powx-n/) | Medium |
+| [0060-permutation-sequence](https://github.com/kanishka1930/LeetCode-Solutions/tree/main/0060-permutation-sequence/) | Hard |
 | [0066-plus-one](https://github.com/kanishka1930/LeetCode-Solutions/tree/main/0066-plus-one/) | Easy |
 | [0067-add-binary](https://github.com/kanishka1930/LeetCode-Solutions/tree/main/0067-add-binary/) | Easy |
 ## String
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0025-reverse-nodes-in-k-group](https://github.com/kanishka1930/LeetCode-Solutions/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 | [0044-wildcard-matching](https://github.com/kanishka1930/LeetCode-Solutions/tree/main/0044-wildcard-matching/) | Hard |
 | [0050-powx-n](https://github.com/kanishka1930/LeetCode-Solutions/tree/main/0050-powx-n/) | Medium |
+| [0060-permutation-sequence](https://github.com/kanishka1930/LeetCode-Solutions/tree/main/0060-permutation-sequence/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |

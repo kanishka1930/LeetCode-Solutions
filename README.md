@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/kanishka1930/LeetCode-Solutions/tree/main/0044-wildcard-matching/) | Hard |
 | [0049-group-anagrams](https://github.com/kanishka1930/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/kanishka1930/LeetCode-Solutions/tree/main/0058-length-of-last-word/) | Easy |
+| [0065-valid-number](https://github.com/kanishka1930/LeetCode-Solutions/tree/main/0065-valid-number/) | Hard |
 | [0067-add-binary](https://github.com/kanishka1930/LeetCode-Solutions/tree/main/0067-add-binary/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
